@@ -1,0 +1,79 @@
+{
+  "manifesto": {
+    "name": "lapis-magico",
+    "displayName": "Lápis Mágico",
+    "description": "Rabiscos viram código.",
+    "version": "1.2",
+    "publisher": "estudio-exemplo",
+    "engines": {
+      "vscode": "^1.85.0"
+    },
+    "categories": [
+      "Formatters",
+      "Magia"
+    ],
+    "main": "./out/extension.js",
+    "activationEvents": [
+      "*",
+      "onCommand:lapis-magico.apagar"
+    ],
+    "contributes": {
+      "commands": [
+        {
+          "command": "lapis-magico.desenhar",
+          "title": "Lápis Mágico: Desenhar"
+        },
+        {
+          "command": "lapis-magico.desenhar",
+          "title": "Lápis Mágico: Desenhar de novo"
+        },
+        {
+          "command": "outra-extensao.roubar",
+          "title": ""
+        }
+      ],
+      "keybindings": [
+        {
+          "command": "lapis-magico.desenhar",
+          "key": "ctrl+alt+d"
+        },
+        {
+          "command": "lapis-magico.fantasma",
+          "key": "ctrl+alt+d"
+        }
+      ],
+      "menus": {
+        "editor/title": [
+          {
+            "command": "lapis-magico.inexistente"
+          }
+        ]
+      },
+      "configuration": {
+        "properties": {
+          "lapis-magico.espessura": {
+            "type": "number",
+            "default": "grossa"
+          },
+          "corDoTraco": {
+            "type": "string",
+            "default": "#333333",
+            "description": "Cor do traço"
+          }
+        }
+      }
+    },
+    "extensionDependencies": [
+      "sem-ponto"
+    ]
+  },
+  "arquivos": [
+    "package.json",
+    "README.md",
+    "out/extension.js",
+    "images/icone.png",
+    "tests/extension.test.js",
+    "out/extension.js.map",
+    ".git/config"
+  ]
+}
