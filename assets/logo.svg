@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="28" fill="#f7ead9"/>
+  <rect x="24" y="70" width="192" height="118" rx="24" fill="#b5541e"/>
+  <rect x="38" y="84" width="164" height="90" rx="16" fill="#8a3f14"/>
+  <line x1="48" y1="94" x2="192" y2="94" stroke="#d98e4a" stroke-width="4" stroke-dasharray="8 6"/>
+  <g>
+    <rect x="52" y="106" width="104" height="17" fill="#e63946"/><rect x="52" y="106" width="14" height="17" fill="#e8a2b4"/>
+    <polygon points="156,106 188,114 156,123" fill="#f3d9b0"/><polygon points="176,110 188,114 176,118" fill="#333"/>
+    <rect x="52" y="132" width="78" height="17" fill="#2a9d8f"/><rect x="52" y="132" width="14" height="17" fill="#e8a2b4"/>
+    <polygon points="130,132 162,140 130,149" fill="#f3d9b0"/><polygon points="150,136 162,140 150,144" fill="#333"/>
+    <rect x="52" y="158" width="118" height="17" fill="#4361ee"/><rect x="52" y="158" width="14" height="17" fill="#e8a2b4"/>
+    <polygon points="170,158 202,166 170,175" fill="#f3d9b0"/><polygon points="190,162 202,166 190,170" fill="#333"/>
+  </g>
+  <rect x="30" y="24" width="86" height="38" rx="6" fill="#fffaf0" transform="rotate(-3 73 43)"/>
+  <text x="73" y="50" text-anchor="middle" font-family="monospace" font-size="19" fill="#3a2c1e" transform="rotate(-3 73 43)">794</text>
+</svg>

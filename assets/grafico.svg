@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400">
+<rect width="760" height="400" fill="#f7ead9"/>
+<text x="28" y="40" font-family="monospace" font-size="20" fill="#3a2c1e">ARA 794 — estojo da extensão (demo)</text>
+<text x="28" y="64" font-family="monospace" font-size="13" fill="#8a7358">estudio-exemplo.lapis-magico · nota 56/100 · 8 erros · 8 avisos</text>
+<rect x="28" y="92" width="704" height="252" rx="26" fill="#b5541e"/>
+<rect x="44" y="108" width="672" height="220" rx="18" fill="#8a3f14"/>
+<rect x="150" y="132" width="333" height="20" rx="4" fill="#e63946"/>
+<polygon points="483,132 517,142 483,152" fill="#f3d9b0"/>
+<polygon points="505,136 517,142 505,148" fill="#333"/>
+<rect x="150" y="132" width="16" height="20" fill="#e8a2b4"/>
+<text x="140" y="147" text-anchor="end" font-family="monospace" font-size="13" fill="#f7ead9">identidade</text>
+<text x="531" y="147" font-family="monospace" font-size="14" fill="#f7ead9">65</text>
+<rect x="150" y="174" width="110" height="20" rx="4" fill="#f4a261"/>
+<polygon points="260,174 294,184 260,194" fill="#f3d9b0"/>
+<polygon points="282,178 294,184 282,190" fill="#333"/>
+<rect x="150" y="174" width="16" height="20" fill="#e8a2b4"/>
+<text x="140" y="189" text-anchor="end" font-family="monospace" font-size="13" fill="#f7ead9">comandos</text>
+<text x="308" y="189" font-family="monospace" font-size="14" fill="#f7ead9">12</text>
+<rect x="150" y="216" width="312" height="20" rx="4" fill="#2a9d8f"/>
+<polygon points="462,216 496,226 462,236" fill="#f3d9b0"/>
+<polygon points="484,220 496,226 484,232" fill="#333"/>
+<rect x="150" y="216" width="16" height="20" fill="#e8a2b4"/>
+<text x="140" y="231" text-anchor="end" font-family="monospace" font-size="13" fill="#f7ead9">ativação</text>
+<text x="510" y="231" font-family="monospace" font-size="14" fill="#f7ead9">60</text>
+<rect x="150" y="258" width="362" height="20" rx="4" fill="#4361ee"/>
+<polygon points="512,258 546,268 512,278" fill="#f3d9b0"/>
+<polygon points="534,262 546,268 534,274" fill="#333"/>
+<rect x="150" y="258" width="16" height="20" fill="#e8a2b4"/>
+<text x="140" y="273" text-anchor="end" font-family="monospace" font-size="13" fill="#f7ead9">configuração</text>
+<text x="560" y="273" font-family="monospace" font-size="14" fill="#f7ead9">72</text>
+<rect x="150" y="300" width="350" height="20" rx="4" fill="#9b5de5"/>
+<polygon points="500,300 534,310 500,320" fill="#f3d9b0"/>
+<polygon points="522,304 534,310 522,316" fill="#333"/>
+<rect x="150" y="300" width="16" height="20" fill="#e8a2b4"/>
+<text x="140" y="315" text-anchor="end" font-family="monospace" font-size="13" fill="#f7ead9">pacote</text>
+<text x="548" y="315" font-family="monospace" font-size="14" fill="#f7ead9">69</text>
+<text x="28" y="378" font-family="monospace" font-size="13" fill="#8a7358">veredito: não empacote ainda: corrija os erros</text>
+</svg>
